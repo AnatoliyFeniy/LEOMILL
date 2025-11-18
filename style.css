@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Manrope:wght@200..800&family=Oswald:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1760px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.flex {
+    display: flex;
+}
+
+/* --------------------------------header and section 1---------------------------- */
+.header-and-sec1 {
+    background-image: url(./images/d835daa6743c68db61bcd09cb0ba3f854c61591c.jpg);
+    height: 950px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 60px;
+}
+
+/* header */
+.header-wrap {
+    width: 1760px;
+    height: 128px;
+    background-color: rgba(241, 236, 236, 0.1);
+    backdrop-filter: blur(40px);
+    align-items: center;
+
+    .header-logo {
+        margin-left: 80px;
+    }
+
+    .header-menu {
+        display: flex;
+        gap: 73px;
+        margin-left: 129px;
+    }
+
+    .header-items {
+        font-family: "Oswald", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: #0000005c;
+    }
+
+    .header-social {
+        display: flex;
+        gap: 40px;
+        background-color: rgba(0, 0, 0, 0.332);
+        margin-left: 149px;
+    }
+}
+
+/* section 1 */
+.sec1-wrap {
+    width: 1134px;
+    height: 436px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-left: 200px;
+    margin-top: 80px;
+
+    .sec1-title {
+        font-family: "Oswald", sans-serif;
+        font-weight: 500;
+        font-size: 64px;
+        color: #FFEEEE;
+    }
+
+    .sec1-text {
+        font-family: "Manrope", sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        color: #D8D6D6;
+    }
+
+    .sec1-button {
+        background-color: #FF9857;
+        width: 238px;
+        height: 56px;
+        border: none;
+        border-radius: 15px;
+        font-family: "Alexandria", sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 24px;
+        color: #FFFFFF;
+    }
+}
+
+/* -----------------------------------------section 2--------------------------------- */
+.sec2-wrap {
+    height: 740px;
+    background-color: #20201F;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 64px;
+}
+
+.sec2-title {
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    color: white;
+
+    span {
+        color: #FF9857;
+    }
+}
+
+.sec2-info {
+    gap: 42px;
+}
+
+.s2inf-p1 {
+    h3 {
+        font-family: "Oswald", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: #EFEFEF;
+    }
+
+    p {
+        font-family: "Manrope", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        color: #9D9D9D;
+        margin-top: 42px;
+    }
+}
+
+.s2inf-p2 {
+    width: 255px;
+
+    h3 {
+        font-family: "Oswald", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: #EFEFEF;
+        margin-left: 30px;
+    }
+
+    .p2-part {
+        margin-top: 72px;
+        display: flex;
+        flex-direction: column;
+        gap: 42px;
+
+        p {
+            font-family: "Oswald", sans-serif;
+            font-weight: 500;
+            font-size: 20px;
+            color: #EFEFEF;
+            padding-left: 60px;
+        }
+    }
+}
+
+/* -----------------------------------------section 3--------------------------------- */
+.sec3-wrap {
+    height: 950px;
+    background-color: #20201F;
+
+    img {
+        width: 366px;
+        height: 740px;
+    }
+
+    div {
+        margin-top: 64px;
+    }
+}
+
+.sec3-title {
+    margin-left: 623px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    color: white;
+    padding-top: 75px;
+
+    span {
+        color: #FF9857;
+    }
+}
+
+/* -----------------------------------------section 4--------------------------------- */
+.sec4-wrap {
+    display: flex;
+    flex-direction: column;
+    height: 740px;
+    background-color: #20201F;
+    align-items: center;
+    gap: 64px;
+}
+
+.sec4-title {
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    color: white;
+    margin-top: 72px;
+
+    span {
+        color: #FF9857;
+    }
+}
+
+.sec4-info {
+    gap: 42px;
+}
+
+.s4inf-p1 {
+    h3 {
+        font-family: "Oswald", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: #EFEFEF;
+    }
+
+    p {
+        font-family: "Manrope", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        color: #9D9D9D;
+        margin-top: 42px;
+    }
+
+    .sec4-button {
+        background-color: #FF9857;
+        width: 238px;
+        height: 56px;
+        border: none;
+        border-radius: 15px;
+        font-family: "Alexandria", sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 24px;
+        color: #FFFFFF;
+        margin-top: 42px;
+    }
+}
+
+.s4inf-p2 {
+    gap: 42px;
+    align-items: center;
+}
+
+.infp2-part1 {
+    display: flex;
+    flex-direction: column;
+    gap: 46.33px;
+
+    p {
+        font-family: "Alexandria", sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 24px;
+        color: #FFEEEE;
+    }
+}
+
+.infp2-part2 {
+    display: flex;
+    flex-direction: column;
+    gap: 46.33px;
+
+    p {
+        font-family: "Manrope", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        color: #9D9D9D;
+    }
+}
+
+/* -----------------------------------------section 5--------------------------------- */
+.sec5-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    height: 740px;
+    align-items: center;
+}
+
+.sec5-title {
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    color: white;
+    margin-top: 80px;
+    color: #343333;
+    span {
+        color: #FF9857;
+    }
+}
+.sec5-info{
+    gap: 42px;
+}
+.sec5inf-p1{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    p{
+        font-family: "Oswald", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: #9D9D9D;
+    }
+
+}
+.sec5inf-p2 {
+    h3 {
+        font-family: "Oswald", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: #343333;
+    }
+
+    p {
+        font-family: "Manrope", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        color: #9D9D9D;
+        margin-top: 42px;
+    }
+}
+/* -----------------------------------footer-------------------------------------- */
+.footer-wrap{
+    height: 380px;
+    background-color: #111111;
+    padding-top: 79px;
+    p{
+        font-family: "Manrope", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        color: #9A9898;
+        margin: 72px 180px;
+    }
+}
+.ft-info{
+    height: 128px;
+    background-color: #F1ECEC1A;
+    align-items: center;
+    justify-content: space-around;
+    img{
+        margin-left: 100px;
+    }
+}
+.footer-menu{
+    gap: 73px;
+    .footer-items{
+        font-family: "Manrope", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        color: #FFFBFB;
+    }
+}
